@@ -17,12 +17,10 @@
 #### Node.js e npm
 
 ![Instalação do Node.js e npm](https://github.com/user-attachments/assets/98215eb7-4016-4518-a6ff-cdd9a48dc9bd)
-image7.png)
 
 #### PostgreSQL
 
 ![Instalação do PostgreSQL](https://github.com/user-attachments/assets/9ba263b3-276f-420c-9688-d874ea1e12c1)
-.png)
 
 #### Instalar Prisma ORM
 
@@ -73,7 +71,7 @@ npx prisma migrate dev --name init
 
 #### Backend
 
-![Exemplo de código do Backend]((https://github.com/user-attachments/assets/b5d544b0-3fc7-4215-915f-a9be324bc9a3)
+![Exemplo de código do Backend](https://github.com/user-attachments/assets/b5d544b0-3fc7-4215-915f-a9be324bc9a3)
 
 #### Frontend (React)
 
