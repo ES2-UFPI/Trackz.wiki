@@ -38,7 +38,7 @@
 | 6 - Banco de Dados                      | Configurar PostgreSQL + modelo User                           |          | 4          | Marcos Vinicios                            | ☐              |
 | 7 - Autenticação                        | Implementar autenticação JWT                                  |          | 5          | Marcos Vinicios                            | ☐              |
 | 8 - Frontend - Login                    | Implementar tela de login                                     |    #2     | 4          | Antonio Anderson                           | ☐              |
-| 9 - Frontend - Cadastro                 | Implementar tela de cadastro                                  |        | 4          | Antonio Anderson                           | ☐              |
+| 9 - Frontend - Cadastro                 | Implementar tela de cadastro                                  |     #9   | 4          | Antonio Anderson                           | ☐              |
 | 10 - Integração Login                   | Conectar login/cadastro com backend                           |         | 4          | Antonio Anderson + Marcos Vinicios        | ☐              |
 
 **Total de Pontos:** 43
