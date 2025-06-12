@@ -58,7 +58,7 @@ Total de pontos distribuídos: 3.0 (1 ponto por integrante)
 * **Histórico de Revisão:**
     | data | versão | descição | Ator |
     | :--- | :--- | :--- | :--- |
-    | 12/06/2025 | 1.0 | Sprint 2: Planejamento | Gabriel Leonardo |
+    | 12/06/2025 | 1.0 | Sprint 2: Planejamento | Antonio Anderson |
 
 ## 1. Informações do Sprint
 
@@ -67,15 +67,15 @@ Total de pontos distribuídos: 3.0 (1 ponto por integrante)
 | **Data de Início** | **12/06/2025** |
 | **Data de Término** | **26/06/2025** |
 | Duração | 14 dias |
-| **Líder do Sprint** | **[Nome do Novo Líder a ser definido pela equipe]** |
+| **Líder do Sprint** | **Antonio Anderson** |
 
 ## 2. Papéis
 
 | papel | nome |
 | :--- | :--- |
-| Desenvolvedor (Backend) | Marcos Vinicius |
+| Desenvolvedor (Backend) | Gabriel Leonardo |
 | Desenvolvedor (Frontend) | Antonio Anderson |
-| Infraestrutura e Testes | Gabriel Leonardo |
+| Infraestrutura e Testes | Marcos Vinicius |
 
 ## 3. Objetivo do Sprint
 
@@ -88,25 +88,16 @@ A seguir estão os itens do backlog selecionados e sua quebra em atividades para
 
 | **Backlog Item** | **Atividade** | **Issues (Novo)** | **Pontos (Est.)** | **Responsável** |
 | :--- | :--- | :--- | :--- | :--- |
-| **Finalização Backend Auth (Sprint I)** | **Atividade 1:** Configurar backend com Prisma ORM e conectar ao PostgreSQL. Criar o modelo de `User`. | #11 | 8 | Marcos Vinicius |
-| **Finalização Backend Auth (Sprint I)** | **Atividade 2:** Implementar rotas reais de `POST /auth/register` (cadastro) e `POST /auth/login` (login com JWT) conectadas ao banco de dados. | #12 | 5 | Marcos Vinicius |
-| **Integração Login/Cadastro (Sprint I)** | **Atividade 3:** Conectar as telas de Login e Cadastro do frontend com os novos endpoints reais do backend. | #13 | 5 | Antonio Anderson |
+| **Finalização Backend Auth (Sprint I)** | **Atividade 1:** Configurar backend com Prisma ORM e conectar ao PostgreSQL. Criar o modelo de `User`. | #31 | 8 | Antonio Anderson  |
+| **Finalização Backend Auth (Sprint I)** | **Atividade 2:** Implementar rotas reais de `POST /auth/register` (cadastro) e `POST /auth/login` (login com JWT) conectadas ao banco de dados. | #33 | 5 | Antonio Anderson |
+| **Integração Login/Cadastro (Sprint I)** | **Atividade 3:** Conectar as telas de Login e Cadastro do frontend com os novos endpoints reais do backend. | #35 | 5 | Antonio Anderson |
 | **Testes de Autenticação Real** | **Atividade 4:** Criar testes e2e para o fluxo completo de cadastro e login (UI -> API -> BD). | #14 | 5 | Gabriel Leonardo |
 | **Integração com API do Spotify** | **Atividade 5:** **Backend:** Criar serviço e endpoints (ex: `/api/spotify/search`, `/api/spotify/album/:id`) para se comunicar com a API do Spotify. | #15 | 8 | Marcos Vinicius |
-| **Explorar Músicas e Detalhes** | **Atividade 6:** **Frontend:** Implementar a página `/explorar` com a UI de busca e a exibição da lista de resultados. | #16 | 8 | Antonio Anderson |
-| **Explorar Músicas e Detalhes** | **Atividade 7:** **Frontend:** Implementar a página de detalhes da música/álbum (rota dinâmica) que exibe as informações vindas do backend. | #17 | 5 | Antonio Anderson |
+| **Explorar Músicas e Detalhes** | **Atividade 6:** **Frontend:** Implementar a página `/explorar` com a UI de busca e a exibição da lista de resultados. | #28 | 8 | Antonio Anderson |
+| **Explorar Músicas e Detalhes** | **Atividade 7:** **Frontend:** Implementar a página de detalhes da música/álbum (rota dinâmica) que exibe as informações vindas do backend. | #30 | 5 | Antonio Anderson |
 | **Testes da Nova Feature** | **Atividade 8:** Criar testes unitários (backend) e de componente (frontend) para a funcionalidade de busca e visualização. | #18 | 5 | Gabriel Leonardo |
 | **(Stretch Goal) Criar Publicação** | **Atividade 9:** **Backend:** Criar a rota `POST /posts` e o modelo `Post` no banco de dados. | #19 | 5 | Marcos Vinicius |
 | **(Stretch Goal) Criar Publicação** | **Atividade 10:** **Frontend:** Criar a UI para fazer uma nova publicação na página de detalhes de uma música. | #20 | 5 | Antonio Anderson |
 | **Total de Pontos Estimados** | | | **59** | |
-
----
-**Observações e Estratégia:**
-
-* **Prioridade Máxima:** A conclusão das **Atividades 1, 2 e 3** é crítica e deve ser o foco inicial do sprint, pois são pendências do sprint anterior e desbloqueiam todo o resto do trabalho.
-* **Comunicação:** A colaboração entre Backend (Marcos) e Frontend (Antonio) na **Atividade 3** é essencial. É preciso definir e concordar com o "contrato" da API de login/cadastro o mais rápido possível.
-* **Testes Contínuos:** Os testes (Gabriel) devem ser desenvolvidos em paralelo com as funcionalidades para garantir a cobertura e a qualidade, conforme o lembrete do professor.
-* **Stretch Goals (Metas Estendidas):** As atividades 9 e 10 devem ser iniciadas apenas se todas as outras (1 a 8) forem concluídas. Isso garante a entrega do objetivo principal do sprint.
-
 
 
