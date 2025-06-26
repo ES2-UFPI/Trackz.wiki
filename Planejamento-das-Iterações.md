@@ -100,4 +100,13 @@ A seguir estão os itens do backlog selecionados e sua quebra em atividades para
 | **(Stretch Goal) Criar Publicação** | **Atividade 10:** **Frontend:** Criar a UI para fazer uma nova publicação na página de detalhes de uma música. | #20 | 5 | Antonio Anderson |
 | **Total de Pontos Estimados** | | | **59** | |
 
+Avaliação da Equipe – Sprint 2
+
+| Integrante           | Atividades desenvolvidas                                                                                                        | Pontuação |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------|-----------|
+| Marcos Vinicius (Infra/Testes)      | Não entregou as tarefas atribuídas (testes e implementação CI/CD).                | 0.4      |
+| Antonio Anderson (Frontend)     | Concluiu com êxito as telas de explorar, configurações, album/musica, perfil do usuário.                                  | 1.3      |
+| Gabriel Leonardo (Backend) | Concluiu a configuração da api no backend implementando endpoints para explorar, album, top tracks.| 1.3       |
+
+Total de pontos distribuídos: 3.0 (1 ponto por integrante)
 
